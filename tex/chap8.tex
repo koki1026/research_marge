@@ -1,0 +1,43 @@
+\chapter{今後の展望}\chaplab{future_work}
+
+\section{動作条件制御による難例生成}
+\label{sec:hard_example_generation}
+本研究で明らかになった検知失敗パターンを踏まえ，意図的に難例を生成する手法の開発が考えられる．
+具体的には以下のアプローチが有効である．
+\begin{itemize}
+	\item 特定の速度・加速度パターンでの計画的データ取得
+	\item シミュレーション環境での難例生成
+	\item データ拡張による難例の増強
+\end{itemize}
+
+
+\section{歪み画像の補正・生成}
+\label{sec:distortion_correction}
+船体運動に起因する画像歪みに対して，以下の対策が考えられる．
+\begin{itemize}
+	\item IMUデータを用いた歪み補正アルゴリズム
+	\item 歪み画像の生成による学習データ拡張
+	\item 歪みに頑健なモデルアーキテクチャの開発
+\end{itemize}
+
+
+\section{マルチモーダル検知への拡張}
+\label{sec:multimodal_detection}
+本研究で構築したプラットフォームは，サイドスキャンソナー以外にも複数のセンサを搭載している．
+今後は以下のマルチモーダル検知手法の開発が期待される．
+\begin{itemize}
+	\item ソナー画像とLiDARの融合
+	\item RGB画像とサーモカメラの併用
+	\item 音響センサによる補完
+\end{itemize}
+
+
+\section{実運用システムへの展開}
+\label{sec:practical_deployment}
+本研究の成果を実際の水難事故捜索に適用するためには，以下の課題への対応が必要である．
+\begin{itemize}
+	\item リアルタイム検知システムの構築
+	\item 捜索計画への統合
+	\item 現場での運用性評価
+	\item 法規制・安全基準への適合
+\end{itemize}

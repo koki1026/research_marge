@@ -1,0 +1,57 @@
+\chapter{考察}\chaplab{discussion}
+
+\section{検知成功例の分析}
+\label{sec:success_cases}
+
+\subsection{人型物体の典型的検知パターン}
+検知に成功した事例を分析した結果，以下の特徴が確認された．
+\begin{itemize}
+	\item 明確な輪郭とコントラスト
+	\item 水底との明確な境界
+	\item 安定した航行速度での取得
+\end{itemize}
+
+% 成功例の画像を図として挿入
+%\begin{figure}[tb]
+%	\centering
+%	\includegraphics[width=0.8\linewidth]{tex/figures/success_example.pdf}
+%	\caption{検知成功例}
+%	\label{fig:success_example}
+%\end{figure}
+
+
+\section{検知失敗例（難例）の分析}
+\label{sec:failure_cases}
+
+本研究において重要な知見は，検知失敗事例の分析である．
+失敗事例を以下の3つのカテゴリに分類した．
+
+\subsection{形状歪み}
+船舶の加速度変化により，人型物体の形状が歪んで観測されるケース．
+% 具体例と原因分析
+
+\subsection{コントラスト不足}
+水底の地質や堆積物により，人型物体と背景のコントラストが低下するケース．
+% 具体例と原因分析
+
+\subsection{船体運動の影響}
+波浪や旋回による船体の姿勢変動が画像品質に影響を与えるケース．
+% 具体例と原因分析
+
+
+\section{撮像条件と検知性能の関係}
+\label{sec:imaging_conditions}
+
+\subsection{速度と検知性能}
+% 船舶速度と検知性能の関係を分析
+% グラフによる可視化
+
+\subsection{加速度と検知性能}
+% 加速度変化と検知性能の関係を分析
+% 制御環境データによる定量評価
+
+\subsection{実環境ノイズの影響}
+% 実環境特有のノイズ（水中浮遊物、地形変化など）の影響分析
+% 実環境データと制御環境データの比較
+
+% 本章は論文の核心部分であり，修士論文としての深掘りを示す

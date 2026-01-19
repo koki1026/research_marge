@@ -1,0 +1,75 @@
+\chapter{データセット構築手法}\chaplab{dataset}
+
+\section{ソナーデータの画像化処理}
+\label{sec:image_processing}
+
+\subsection{連続ソナーデータの分割}
+% 連続的に取得されるソナーデータの分割方法について記述
+
+\subsection{画像サイズ設計}
+% 深層学習モデルへの入力に適した画像サイズの設計について記述
+
+
+\section{アノテーション方針}
+\label{sec:annotation_policy}
+
+\subsection{人型物体の定義}
+本研究では，以下の基準で人型物体を定義した．
+\begin{itemize}
+	\item 頭部と胴体が識別可能
+	\item 人間の体型に類似した形状
+	\item 水底に位置する物体
+\end{itemize}
+
+\subsection{曖昧例・難例の扱い}
+% アノテーションが困難なケースの扱いについて記述
+% 複数のアノテータによる合意形成プロセスなど
+
+
+\section{データセット構成}
+\label{sec:dataset_composition}
+
+\subsection{クラス構成}
+構築したデータセットのクラス構成を表\ref{tab:class_composition}に示す．
+
+\begin{table}[tb]
+	\centering
+	\caption{データセットのクラス構成（拡張前）}
+	\label{tab:class_composition}
+	\begin{tabular}{l|c|l}
+		\hline
+		クラス名 & サンプル数 & 説明 \\
+		\hline
+		人型物体 (Human) & 35 & SCTD (Human) \\
+		人型物体 (Custom) & 233 & プール実験データ（マネキン）\\
+		人型物体 (Ijira) & 56 & 実環境データ（マネキン・生データ）\\
+		航空機 (Aircraft) & 57 & SCTD (Aircraft) \\
+		船舶 (Ship) & 271 & SCTD (Ship) \\
+		\hline
+		合計 & 936 & （拡張前、推定） \\
+		\hline
+	\end{tabular}
+\end{table}
+
+\subsection{学習・検証・評価分割}
+本研究では、データセットを学習用、検証用に分割した。
+SCTDおよびプールデータを統合し、さらにData Augmentation（5倍拡張）を施したデータセット（SSSD再現版）の分割は以下の通りである（SSYOLO再現実験）。
+
+\begin{table}[tb]
+	\centering
+	\caption{データセットの分割（SSSD再現版）}
+	\label{tab:data_split}
+	\begin{tabular}{l|c|c}
+		\hline
+		分割 & サンプル数 & 割合 \\
+		\hline
+		学習用 (Train) & 3540 & 100\% (検証用含む設定もあり) \\
+		検証用 (Val) & (Trainから分割) & - \\
+		\hline
+		合計 & 3540 & 100\% \\
+		\hline
+	\end{tabular}
+\end{table}
+
+\subsection{YOLO形式への変換}
+% アノテーションデータをYOLO形式に変換する手法について記述
